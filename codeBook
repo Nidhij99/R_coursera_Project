@@ -1,0 +1,30 @@
+This CodeBook describes the variables in the dataset `tidy_dataset.txt` created for the Getting and Cleaning Data Project
+
+### variables are - Subject
+- Type: Integer  
+- Description: ID of the person who performed the activity (ranges from 1 to 30)
+
+### Activity
+- Type: Categorical  
+- Description: The activity performed by the subject  
+- Possible Values:
+  - WALKING
+  - WALKING_UPSTAIRS
+  - WALKING_DOWNSTAIRS
+  - SITTING
+  - STANDING
+  - LAYING
+
+### Measurement Variables
+All remaining variables are averages of sensor measurements (mean and standard deviation) for each subject and activity. the measurements come from the smartphone accelerometer and gyroscope.
+
+### Data Processing Questions solved - 
+Merged the training and test datasets 
+Extracted only the measurements with mean() and std()  
+Added descriptive activity names  
+Cleaned variable names  
+Created a tidy dataset by averaging each variable for each subject and activity  
+
+## Output
+
+The dataset is saved in `tidy_dataset.txt`.
